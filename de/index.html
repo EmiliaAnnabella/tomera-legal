@@ -180,7 +180,10 @@ button:focus-visible{
   gap:1.5rem;
   align-items:start;
 }
-
+  /* Keep both phones level, whatever the caption length */
+.pair{grid-template-rows:auto auto}
+.screen{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}
+.screen .shot{align-self:start}
 .screen figcaption{
   margin:0 0 1rem;
   font-size:.9375rem;
