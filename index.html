@@ -3,9 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tomera · Cycle-aware strength training</title>
+<title>Tomera · Cycle-based strength training</title>
 <meta name="description" content="Get stronger, even on the hard days of your cycle. Your plan adjusts when your period, symptoms or energy calls for it, and tells you why. Built for PCOS, endometriosis, irregular cycles, hormonal contraception and perimenopause. Your data stays on your phone.">
 <link rel="canonical" href="https://tomera.app/">
+<!-- DE link -->
+<link rel="alternate" hreflang="en" href="https://tomera.app/">
+<link rel="alternate" hreflang="de" href="https://tomera.app/de/">
+<link rel="alternate" hreflang="x-default" href="https://tomera.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tomera · Cycle-based strength training">
 <meta property="og:description" content="Get stronger, even on the hard days of your cycle.">
@@ -77,7 +81,17 @@ button:focus-visible{
   gap:1rem;
   flex-wrap:wrap;
 }
+/* DE link */
 .mark{display:block;height:56px;width:auto}
+.mast-right{display:flex;align-items:baseline;gap:1.25rem;flex-wrap:wrap}
+.lang{
+  font-size:.8125rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  text-underline-offset:3px;
+}
+.lang:hover{color:var(--clay)}
 .status{
   font-size:.8125rem;
   letter-spacing:.08em;
@@ -409,7 +423,11 @@ button:focus-visible{
 <header class="masthead">
   <div class="wrap">
     <img class="mark" src="tomera_lockup_horizontal_light.svg" alt="Tomera">
-    <p class="status">Coming to the App Store</p>
+    <!-- DE link -->
+    <div class="mast-right">
+      <p class="status">Coming to the App Store</p>
+      <a class="lang" href="/de/" hreflang="de" lang="de">Deutsch</a>
+    </div>
   </div>
 </header>
 
@@ -634,7 +652,6 @@ button:focus-visible{
       <a href="/datenschutz.html">Datenschutz</a>
       <a href="/impressum.html">Impressum</a>
       <a href="mailto:privacy@tomera.app">privacy@tomera.app</a>
-      <a href="mailto:support@tomera.app">support@tomera.app</a>
     </nav>
   </div>
 </footer>

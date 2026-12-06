@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomera · Zyklusbewusstes Krafttraining</title>
+<meta name="description" content="Stärker werden, auch an den harten Tagen deines Zyklus. Dein Plan passt sich an, wenn deine Periode, Symptome oder Energie es verlangen, und sagt dir, warum. Für PCOS, Endometriose, unregelmäßige Zyklen, hormonelle Verhütung und Perimenopause. Deine Daten bleiben auf deinem iPhone.">
+<link rel="canonical" href="https://tomera.app/de/">
+<link rel="alternate" hreflang="en" href="https://tomera.app/">
+<link rel="alternate" hreflang="de" href="https://tomera.app/de/">
+<link rel="alternate" hreflang="x-default" href="https://tomera.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tomera · Zyklusbewusstes Krafttraining">
+<meta property="og:description" content="Stärker werden, auch an den harten Tagen deines Zyklus.">
+<meta property="og:url" content="https://tomera.app/de/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://tomera.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tomera an zwei verschiedenen Tagen im selben Zyklus, einmal sanfter, einmal mit vollem Ziel.">
+<meta property="og:site_name" content="Tomera">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/icon.png">
+
+<style>
+:root{
+  --paper:#F7F4EF;
+  --card:#EBE5DC;
+  --ink:#33302D;
+  --ink-soft:#6B645E;
+  --clay:#B0603C;
+  --line:#DED6CA;
+
+  --menstrual:#C9857D;
+  --follicular:#A9BE9B;
+  --ovulation:#A9BBD1;
+  --luteal:#E0CDB0;
+
+  --measure:66rem;
+}
+
+*{box-sizing:border-box}
+
+html{-webkit-text-size-adjust:100%}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+.wrap{
+  width:100%;
+  max-width:var(--measure);
+  margin:0 auto;
+  padding:0 1.5rem;
+}
+
+a{color:var(--clay)}
+a:focus-visible,
+button:focus-visible{
+  outline:2px solid var(--clay);
+  outline-offset:3px;
+  border-radius:2px;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead{
+  padding:2.25rem 0 1rem;
+}
+.masthead .wrap{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.mark{display:block;height:56px;width:auto}
+.mast-right{display:flex;align-items:baseline;gap:1.25rem;flex-wrap:wrap}
+.lang{
+  font-size:.8125rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  text-underline-offset:3px;
+}
+.lang:hover{color:var(--clay)}
+.status{
+  font-size:.8125rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin:0;
+}
+
+/* ---------- hero ---------- */
+
+.hero{padding:3.5rem 0 0}
+
+.eyebrow{
+  font-size:.8125rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin:0 0 1.5rem;
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,460px);
+  gap:4rem;
+  align-items:center;
+}
+
+.hero h1{
+  font-family:ui-serif,"New York",Georgia,serif;
+  font-weight:400;
+  font-size:clamp(2.3rem,5vw,3.6rem);
+  line-height:1.06;
+  letter-spacing:-.015em;
+  margin:0 0 1.5rem;
+  max-width:15ch;
+}
+
+.lede{
+  font-size:clamp(1.15rem,2.2vw,1.4rem);
+  line-height:1.45;
+  max-width:36ch;
+  margin:0 0 2rem;
+  color:var(--ink);
+}
+.lede .second{display:block;color:var(--ink-soft)}
+
+/* ---------- phase band (signature) ---------- */
+
+.band{
+  display:flex;
+  height:10px;
+  border-radius:999px;
+  overflow:hidden;
+  margin:4.5rem 0 .875rem;
+}
+.band span{display:block}
+.band .m{flex:5;background:var(--menstrual)}
+.band .f{flex:8;background:var(--follicular)}
+.band .o{flex:3;background:var(--ovulation)}
+.band .l{flex:12;background:var(--luteal)}
+
+.band-key{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem 1.25rem;
+  margin:0;
+  padding:0;
+  list-style:none;
+  font-size:.8125rem;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+}
+.band-key li{display:flex;align-items:center;gap:.45rem}
+.dot{width:9px;height:9px;border-radius:999px;display:inline-block}
+.dot.m{background:var(--menstrual)}
+.dot.f{background:var(--follicular)}
+.dot.o{background:var(--ovulation)}
+.dot.l{background:var(--luteal)}
+
+/* ---------- paired screens ---------- */
+
+.pair{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1.5rem;
+  align-items:start;
+}
+
+.screen figcaption{
+  margin:0 0 1rem;
+  font-size:.9375rem;
+  line-height:1.4;
+}
+.screen .day{
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  font-size:.8125rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin:0 0 .35rem;
+}
+.screen .say{color:var(--ink)}
+
+.shot{
+  display:block;
+  width:100%;
+  height:auto;
+  border:7px solid #1d1b1a;
+  border-radius:14% / 6.5%;
+  background:#1d1b1a;
+}
+
+.pair-note{
+  margin:0;
+  max-width:40ch;
+  color:var(--ink-soft);
+  font-size:1rem;
+}
+
+/* ---------- rules and sections ---------- */
+
+.rule{
+  display:flex;
+  height:3px;
+  border-radius:999px;
+  overflow:hidden;
+  margin:5rem 0 0;
+  opacity:.85;
+}
+.rule span{display:block}
+.rule .m{flex:5;background:var(--menstrual)}
+.rule .f{flex:8;background:var(--follicular)}
+.rule .o{flex:3;background:var(--ovulation)}
+.rule .l{flex:12;background:var(--luteal)}
+
+.section{padding:4rem 0 0}
+
+.section h2{
+  font-family:ui-serif,"New York",Georgia,serif;
+  font-weight:400;
+  font-size:clamp(1.9rem,4vw,2.9rem);
+  line-height:1.12;
+  letter-spacing:-.01em;
+  margin:0 0 1.25rem;
+  max-width:20ch;
+}
+
+.section p{
+  max-width:52ch;
+  margin:0 0 1.25rem;
+}
+
+.split{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,270px);
+  gap:3.5rem;
+  align-items:start;
+}
+.split.flip{grid-template-columns:minmax(0,270px) minmax(0,1fr)}
+.split.flip .split-text{order:2}
+.split.flip .split-media{order:1}
+
+.conditions{
+  font-family:ui-serif,"New York",Georgia,serif;
+  font-size:clamp(1.25rem,2.6vw,1.6rem);
+  line-height:1.35;
+  margin:0 0 1.5rem;
+  max-width:22ch;
+}
+
+.floor{
+  background:var(--card);
+  border-radius:18px;
+  padding:1.5rem 1.75rem;
+  margin:2rem 0 0;
+  max-width:52ch;
+}
+.floor p{margin:0;max-width:none}
+.floor strong{font-weight:600}
+
+/* ---------- privacy ---------- */
+
+.privacy{
+  padding:4rem 0 0;
+}
+.privacy p{
+  font-family:ui-serif,"New York",Georgia,serif;
+  font-size:clamp(1.5rem,3.4vw,2.1rem);
+  line-height:1.25;
+  max-width:24ch;
+  margin:0 0 1rem;
+}
+.privacy .sub{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:1rem;
+  line-height:1.6;
+  color:var(--ink-soft);
+  max-width:46ch;
+}
+
+/* ---------- signup ---------- */
+
+.visually-hidden{
+  position:absolute;
+  width:1px;height:1px;
+  padding:0;margin:-1px;
+  overflow:hidden;
+  clip:rect(0 0 0 0);
+  white-space:nowrap;
+  border:0;
+}
+
+.signup-form{max-width:36rem;margin:2rem 0 0}
+
+.field-row{
+  display:flex;
+  gap:.75rem;
+  flex-wrap:wrap;
+}
+
+.field-row input[type=email]{
+  flex:1 1 16rem;
+  min-width:0;
+  font:inherit;
+  color:var(--ink);
+  background:#FFFDFA;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:.85rem 1rem;
+}
+.field-row input[type=email]::placeholder{color:#A79E95}
+.field-row input[type=email]:focus-visible{
+  outline:2px solid var(--clay);
+  outline-offset:1px;
+  border-color:var(--clay);
+}
+
+.field-row button{
+  font:inherit;
+  font-weight:600;
+  color:#FFFDFA;
+  background:var(--clay);
+  border:1px solid var(--clay);
+  border-radius:12px;
+  padding:.85rem 1.5rem;
+  cursor:pointer;
+}
+.field-row button:hover{background:#9C5334;border-color:#9C5334}
+
+.check{
+  display:flex;
+  align-items:flex-start;
+  gap:.65rem;
+  margin:1.15rem 0 0;
+  font-size:.9375rem;
+  line-height:1.5;
+  color:var(--ink-soft);
+  cursor:pointer;
+}
+.check input{
+  margin:.25rem 0 0;
+  width:1.05rem;
+  height:1.05rem;
+  accent-color:var(--clay);
+  flex:none;
+}
+.check a{color:var(--clay)}
+
+.trap{
+  position:absolute;
+  left:-9999px;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+}
+
+/* ---------- footer ---------- */
+
+.foot{
+  margin-top:5rem;
+  border-top:1px solid var(--line);
+  padding:2rem 0 3.5rem;
+  font-size:.9375rem;
+  color:var(--ink-soft);
+}
+.foot .wrap{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.75rem 1.75rem;
+  align-items:baseline;
+  justify-content:space-between;
+}
+.foot nav{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem}
+.foot a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.foot a:hover{color:var(--clay)}
+.foot .copy{margin:0}
+
+/* ---------- responsive ---------- */
+
+@media (max-width:760px){
+  .pair{gap:1.5rem}
+  .split,
+  .split.flip{grid-template-columns:minmax(0,1fr);gap:2rem}
+  .split.flip .split-text{order:1}
+  .split.flip .split-media{order:2}
+  .split-media{max-width:270px}
+  .hero{padding-top:2.5rem}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:2.5rem}
+  .band{margin-top:3rem}
+  .rule{margin-top:3.5rem}
+  .section{padding-top:3rem}
+}
+
+@media (max-width:420px){
+  .pair{grid-template-columns:minmax(0,1fr);gap:2rem;max-width:16rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <img class="mark" src="/tomera_lockup_horizontal_light.svg" alt="Tomera">
+    <div class="mast-right">
+      <!-- Ab dem Release ersetzen durch:
+      <a class="status" href="https://apps.apple.com/de/app/tomera/idAPPLE_ID">Jetzt im App Store</a>
+      (Apple ID: App Store Connect > App-Informationen) -->
+      <p class="status">Bald im App Store</p>
+      <a class="lang" href="/" hreflang="en" lang="en">English</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <p class="eyebrow">Zyklusbewusstes Krafttraining</p>
+          <h1>Stärker werden, auch an den harten Tagen deines Zyklus.</h1>
+          <p class="lede">
+            Dein Plan passt sich an, wenn deine Periode, Symptome oder Energie es verlangen,
+            <span class="second">und sagt dir, warum.</span>
+          </p>
+          <p class="pair-note">
+            Dieselbe Person, dasselbe Programm, zwei Tage im selben Zyklus.
+            Was du eingibst, beeinflusst, was die App für dich plant.
+          </p>
+        </div>
+
+        <div class="pair">
+          <figure class="screen" style="margin:0">
+            <figcaption>
+              <span class="day"><span class="dot m"></span>Tag 1</span>
+              <span class="say">Deine Periode ist da und du hast Krämpfe. Heute wird es sanfter.</span>
+            </figcaption>
+            <img class="shot" src="hero-hard-day.jpg" alt="Eine Übung an einem harten Tag: Das Ziel ist auf 4 bis 8 Wiederholungen gesenkt, mit der Erklärung, dass das Volumen heute reduziert ist.">
+          </figure>
+
+          <figure class="screen" style="margin:0">
+            <figcaption>
+              <span class="day"><span class="dot f"></span>Tag 10</span>
+              <span class="say">Heute hast du keine Beschwerden, also gilt dein volles Ziel.</span>
+            </figcaption>
+            <img class="shot" src="hero-normal-day.jpg" alt="Eine Übung an einem normalen Tag: das volle Ziel von 8 bis 12 Wiederholungen, mit der Erklärung, wann es steigt.">
+          </figure>
+        </div>
+
+      </div>
+
+      <div class="band" role="img" aria-label="Ein Zyklus in vier Phasen: Menstruation, Follikelphase, Eisprung, Lutealphase.">
+        <span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span>
+      </div>
+      <ul class="band-key">
+        <li><span class="dot m"></span>Menstruation</li>
+        <li><span class="dot f"></span>Follikelphase</li>
+        <li><span class="dot o"></span>Eisprung</li>
+        <li><span class="dot l"></span>Lutealphase</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-text">
+          <h2>Krafttraining für Zyklen, die nicht nach Plan laufen.</h2>
+          <p class="conditions">
+            PCOS. Endometriose. Unregelmäßige Zyklen. Hormonelle Verhütung.
+            Perimenopause.
+          </p>
+          <p>
+            Wenn dein Zyklus nicht nach Lehrbuch 28 Tage dauert, rechnet die App
+            mit der Zykluslänge, die du eingestellt hast, und sagt dir offen, wann
+            sie nur schätzt. Deine vergangenen Phasen ergeben sich aus den Perioden,
+            die du eingetragen hast. Wo du nichts eingetragen hast, bleibt der
+            Kalender leer.
+          </p>
+        </div>
+        <div class="split-media">
+          <img class="shot" src="training-by-feel.jpg" alt="Der Startbildschirm für eine Nutzerin ohne regelmäßige Periode: das nächste Workout und eine Karte, die erklärt, dass sich das Training nach ihren Angaben beim Check-in richtet.">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split flip">
+        <div class="split-text">
+          <h2>Mit hormoneller Verhütung bleiben deine Ziele, wo sie sind.</h2>
+          <p>
+            Tomera erfindet keine Phasen für einen Zyklus, den du gerade nicht hast.
+            Die App folgt dem Rhythmus, den du einstellst, und den Blutungstagen,
+            die du einträgst. Anpassungen kommen von den Symptomen und der Energie,
+            die du angibst.
+          </p>
+
+          <div class="floor">
+            <p>
+              <strong>Gar keine Blutung?</strong> Pille im Langzyklus, Implantat,
+              Hormonspirale, nach einer Geburt, Stillzeit, Amenorrhoe. Gib es bei
+              der Einrichtung an, dann zeigt die App keine Phasen mehr, die sie
+              nicht ablesen kann. Dein Training richtet sich weiter nach Symptomen,
+              Energie und Schmerzen. Nichts fragt dich nach einem Datum, das du
+              nicht hast.
+            </p>
+          </div>
+        </div>
+        <div class="split-media">
+          <img class="shot" src="today-contraception.jpg" alt="Der Startbildschirm für eine Nutzerin mit hormoneller Verhütung: hormonaktive Tage und das nächste Workout, ohne Zyklusphase und ohne Zyklustag.">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-text">
+          <h2>Hinter jeder Zahl steht eine Begründung.</h2>
+          <p>
+            Die meisten Trainings-Apps geben dir Sätze und Wiederholungen vor und
+            lassen dich raten, woher sie kommen. Tomera zeigt dir die Entscheidung:
+            was du letztes Mal geschafft hast, was gleich bleibt, was sich heute
+            ändert und was dein Ziel steigen lässt.
+          </p>
+          <p>
+            Die Regeln sind fest und nachvollziehbar. Nichts passiert in einer
+            Blackbox, und wenn etwas wehtut, stoppt die App diese Übung und bietet
+            dir eine Alternative an.
+          </p>
+
+          <div class="floor">
+            <p>
+              <strong>Zur Studienlage.</strong> Die Forschung zum Training nach
+              Zyklusphasen liefert uneinheitliche Ergebnisse, und die Unterschiede
+              von Person zu Person sind groß. Deshalb ist Tomera bewusst vorsichtig
+              gebaut. Die App hält ein Ziel lieber, als es zu früh zu steigern, und
+              verspricht dir keine Prozentzahlen.
+            </p>
+          </div>
+        </div>
+        <div class="split-media">
+          <img class="shot" src="exercise-progress.jpg" alt="Der Fortschritt einer Übung: bestes und aktuelles Gewicht, ein Diagramm mit dem besten Satz pro Einheit und der Verlauf mit Rekorden und Anstrengung (RPE).">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
+  </div>
+
+  <section class="privacy">
+    <div class="wrap">
+      <p>Deine Trainings- und Zyklusdaten bleiben auf deinem iPhone.</p>
+      <p class="sub">
+        Kein Konto, keine Anmeldung. Deine Trainingsdaten verlassen dein iPhone
+        nur, wenn du sie exportierst.
+      </p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
+  </div>
+
+  <section class="section signup">
+    <div class="wrap">
+      <h2>Bleib auf dem Laufenden.</h2>
+      <p>
+        Ab und zu eine E-Mail dazu, was neu ist und woran gerade gearbeitet wird.
+        Sonst nichts, und du kannst dich jederzeit abmelden.
+      </p>
+      <p>
+        Tomera ist kostenpflichtig und kann 14 Tage lang kostenlos getestet werden.
+        Es gibt keine Gratisversion und keine Werbung.
+      </p>
+
+      <form class="signup-form" method="POST" action="https://997e5c6c.sibforms.com/serve/MUIFAInjLkI9BZ-_YHcJpXrPfrME7gpY-C5KtAcmL5wEEbNbIvtaREf4I5l1dRZqAfcch8onMNO19d3HGkPSOKheLhPxkEoBjYmm0zHOeNOYe56IjKCn996uexb-MR3R1acwbJ0tjDbsF9t0eUaotpARieKh8zZwSJwTjdTZuwRWr3pZIW7mYd5KVzApCqODuahFCHlXtdinkGbeCw==">
+        <div class="field-row">
+          <label class="visually-hidden" for="EMAIL">E-Mail-Adresse</label>
+          <input
+            id="EMAIL"
+            type="email"
+            name="EMAIL"
+            required
+            autocomplete="email"
+            placeholder="du@beispiel.de">
+          <button type="submit">Eintragen</button>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="BETA" name="BETA" value="1">
+          <span>Ich möchte auch beim Testen der Beta helfen.</span>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" required>
+          <span>
+            Ich bin einverstanden, diese E-Mails zu erhalten, und habe die
+            <a href="/datenschutz.html">Datenschutzerklärung</a> gelesen. Du bekommst
+            zuerst eine Bestätigungs-E-Mail. Erst wenn du den Link darin anklickst,
+            bekommst du weitere E-Mails.
+          </span>
+        </label>
+
+        <!-- Anti-spam honeypot. Hidden from people, filled in by bots. Do not remove. -->
+        <div class="trap" aria-hidden="true">
+          <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off">
+        </div>
+
+        <input type="hidden" name="locale" value="de">
+        <input type="hidden" name="html_type" value="simple">
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="copy">&copy; 2026 Emilia Radmacher</p>
+    <nav>
+      <a href="/datenschutz.html">Datenschutz</a>
+      <a href="/privacy.html" hreflang="en" lang="en">Privacy Policy</a>
+      <a href="/impressum.html">Impressum</a>
+      <a href="mailto:privacy@tomera.app">privacy@tomera.app</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
