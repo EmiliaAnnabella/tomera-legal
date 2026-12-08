@@ -138,6 +138,27 @@ button:focus-visible{
 }
 .lede .second{display:block;color:var(--ink-soft)}
 
+/* ---------- App Store ---------- */
+
+.get{
+  display:flex;
+  align-items:center;
+  gap:.75rem 1.25rem;
+  flex-wrap:wrap;
+  margin:0 0 2rem;
+}
+.get a{display:inline-block;line-height:0}
+.get img{display:block;height:48px;width:auto}
+.get .where{
+  margin:0;
+  font-size:.9375rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+  max-width:30ch;
+}
+a.status{text-underline-offset:3px}
+a.status:hover{color:var(--clay)}
+
 /* ---------- phase band (signature) ---------- */
 
 .band{
@@ -430,7 +451,7 @@ button:focus-visible{
     <img class="mark" src="tomera_lockup_horizontal_light.svg" alt="Tomera">
     <!-- DE link -->
     <div class="mast-right">
-      <p class="status">Coming to the App Store</p>
+      <a class="status" href="https://apps.apple.com/app/id6790134255?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6790134255">Now on the App Store</a>
       <a class="lang" href="/de/" hreflang="de" lang="de">Deutsch</a>
     </div>
   </div>
@@ -449,6 +470,12 @@ button:focus-visible{
             Your plan adjusts when your period, symptoms or energy calls for it,
             <span class="second">and explains every training decision.</span>
           </p>
+          <div class="get">
+            <a href="https://apps.apple.com/app/id6790134255?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6790134255">
+              <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1796601600" alt="Download on the App Store" width="143" height="48">
+            </a>
+            <p class="where">Available now in Germany, Austria and Switzerland. Pre-order in the US, out January 4.</p>
+          </div>
           <p class="pair-note">
             Same person, same program, two days in the same cycle. What you
             report changes what the app asks of you.
