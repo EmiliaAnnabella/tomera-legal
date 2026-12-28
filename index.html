@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tomera · Cycle-aware strength training</title>
-<meta name="description" content="Get stronger, even on the hard days of your cycle. Your plan adjusts when your period, symptoms or energy calls for it, and explains every training decision. Built for PCOS, endometriosis, irregular cycles, hormonal contraception and perimenopause. Your data stays on your phone.">
+<title>Tomera: strength training for women at home, cycle-aware</title>
+<meta name="description" content="Strength training with dumbbells, bands or body weight. Works on birth control, with PCOS, endometriosis or irregular cycles. iPhone app, 14 days free.">
 <link rel="canonical" href="https://tomera.app/">
 <!-- DE link -->
 <link rel="alternate" hreflang="en" href="https://tomera.app/">
 <link rel="alternate" hreflang="de" href="https://tomera.app/de/">
 <link rel="alternate" hreflang="x-default" href="https://tomera.app/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Tomera · Cycle-aware strength training">
+<meta property="og:title" content="Tomera: strength training at home, cycle-aware">
 <meta property="og:description" content="Get stronger, even on the hard days of your cycle.">
 <meta property="og:url" content="https://tomera.app/">
 <meta property="og:image" content="https://tomera.app/og-image.png">
@@ -23,619 +23,231 @@
 <link rel="icon" href="/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/icon.png">
 
-<style>
-:root{
-  --paper:#F7F4EF;
-  --card:#EBE5DC;
-  --ink:#33302D;
-  --ink-soft:#6B645E;
-  --clay:#B0603C;
-  --line:#DED6CA;
-
-  --menstrual:#C9857D;
-  --follicular:#A9BE9B;
-  --ovulation:#A9BBD1;
-  --luteal:#E0CDB0;
-
-  --measure:66rem;
-}
-
-*{box-sizing:border-box}
-
-html{-webkit-text-size-adjust:100%}
-
-body{
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  font-size:17px;
-  line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-}
-
-.wrap{
-  width:100%;
-  max-width:var(--measure);
-  margin:0 auto;
-  padding:0 1.5rem;
-}
-
-a{color:var(--clay)}
-a:focus-visible,
-button:focus-visible{
-  outline:2px solid var(--clay);
-  outline-offset:3px;
-  border-radius:2px;
-}
-
-/* ---------- masthead ---------- */
-
-.masthead{
-  padding:2.25rem 0 1rem;
-}
-.masthead .wrap{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:1rem;
-  flex-wrap:wrap;
-}
-/* DE link */
-.mark{display:block;height:56px;width:auto}
-.mast-right{display:flex;align-items:baseline;gap:1.25rem;flex-wrap:wrap}
-.lang{
-  font-size:.8125rem;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  color:var(--ink-soft);
-  text-underline-offset:3px;
-}
-.lang:hover{color:var(--clay)}
-.status{
-  font-size:.8125rem;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  color:var(--ink-soft);
-  margin:0;
-}
-
-/* ---------- hero ---------- */
-
-.hero{padding:3.5rem 0 0}
-
-.eyebrow{
-  font-size:.8125rem;
-  letter-spacing:.14em;
-  text-transform:uppercase;
-  color:var(--ink-soft);
-  margin:0 0 1.5rem;
-}
-
-.hero-grid{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(0,460px);
-  gap:4rem;
-  align-items:center;
-}
-
-.hero h1{
-  font-family:ui-serif,"New York",Georgia,serif;
-  font-weight:400;
-  font-size:clamp(2.3rem,5vw,3.6rem);
-  line-height:1.06;
-  letter-spacing:-.015em;
-  margin:0 0 1.5rem;
-  max-width:15ch;
-}
-
-.lede{
-  font-size:clamp(1.15rem,2.2vw,1.4rem);
-  line-height:1.45;
-  max-width:32ch;
-  margin:0 0 2rem;
-  color:var(--ink);
-}
-.lede .second{display:block;color:var(--ink-soft)}
-
-/* ---------- App Store ---------- */
-
-.get{
-  display:flex;
-  align-items:center;
-  gap:.75rem 1.25rem;
-  flex-wrap:wrap;
-  margin:0 0 2rem;
-}
-.get a{display:inline-block;line-height:0}
-.get img{display:block;height:48px;width:auto}
-.get .where{
-  margin:0;
-  font-size:.9375rem;
-  line-height:1.45;
-  color:var(--ink-soft);
-  max-width:30ch;
-}
-a.status{text-underline-offset:3px}
-a.status:hover{color:var(--clay)}
-
-/* ---------- phase band (signature) ---------- */
-
-.band{
-  display:flex;
-  height:10px;
-  border-radius:999px;
-  overflow:hidden;
-  margin:4.5rem 0 .875rem;
-}
-.band span{display:block}
-.band .m{flex:5;background:var(--menstrual)}
-.band .f{flex:8;background:var(--follicular)}
-.band .o{flex:3;background:var(--ovulation)}
-.band .l{flex:12;background:var(--luteal)}
-
-.band-key{
-  display:flex;
-  flex-wrap:wrap;
-  gap:.4rem 1.25rem;
-  margin:0;
-  padding:0;
-  list-style:none;
-  font-size:.8125rem;
-  letter-spacing:.06em;
-  text-transform:uppercase;
-  color:var(--ink-soft);
-}
-.band-key li{display:flex;align-items:center;gap:.45rem}
-.dot{width:9px;height:9px;border-radius:999px;display:inline-block}
-.dot.m{background:var(--menstrual)}
-.dot.f{background:var(--follicular)}
-.dot.o{background:var(--ovulation)}
-.dot.l{background:var(--luteal)}
-
-/* ---------- paired screens ---------- */
-
-.pair{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:1.5rem;
-  align-items:start;
-}
-  /* Keep both phones level, whatever the caption length */
-.pair{grid-template-rows:auto auto}
-.screen{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}
-.screen .shot{align-self:start}
-
-.screen figcaption{
-  margin:0 0 1rem;
-  font-size:.9375rem;
-  line-height:1.4;
-}
-.screen .day{
-  display:flex;
-  align-items:center;
-  gap:.5rem;
-  font-size:.8125rem;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  color:var(--ink-soft);
-  margin:0 0 .35rem;
-}
-.screen .say{color:var(--ink)}
-
-.shot{
-  display:block;
-  width:100%;
-  height:auto;
-  border:7px solid #1d1b1a;
-  border-radius:14% / 6.5%;
-  background:#1d1b1a;
-}
-
-.pair-note{
-  margin:0;
-  max-width:40ch;
-  color:var(--ink-soft);
-  font-size:1rem;
-}
-
-/* ---------- rules and sections ---------- */
-
-.rule{
-  display:flex;
-  height:3px;
-  border-radius:999px;
-  overflow:hidden;
-  margin:5rem 0 0;
-  opacity:.85;
-}
-.rule span{display:block}
-.rule .m{flex:5;background:var(--menstrual)}
-.rule .f{flex:8;background:var(--follicular)}
-.rule .o{flex:3;background:var(--ovulation)}
-.rule .l{flex:12;background:var(--luteal)}
-
-.section{padding:4rem 0 0}
-
-.section h2{
-  font-family:ui-serif,"New York",Georgia,serif;
-  font-weight:400;
-  font-size:clamp(1.9rem,4vw,2.9rem);
-  line-height:1.12;
-  letter-spacing:-.01em;
-  margin:0 0 1.25rem;
-  max-width:20ch;
-}
-
-.section p{
-  max-width:52ch;
-  margin:0 0 1.25rem;
-}
-
-.split{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(0,270px);
-  gap:3.5rem;
-  align-items:start;
-}
-.split.flip{grid-template-columns:minmax(0,270px) minmax(0,1fr)}
-.split.flip .split-text{order:2}
-.split.flip .split-media{order:1}
-
-.conditions{
-  font-family:ui-serif,"New York",Georgia,serif;
-  font-size:clamp(1.25rem,2.6vw,1.6rem);
-  line-height:1.35;
-  margin:0 0 1.5rem;
-  max-width:22ch;
-}
-
-.floor{
-  background:var(--card);
-  border-radius:18px;
-  padding:1.5rem 1.75rem;
-  margin:2rem 0 0;
-  max-width:52ch;
-}
-.floor p{margin:0;max-width:none}
-.floor strong{font-weight:600}
-
-/* ---------- privacy ---------- */
-
-.privacy{
-  padding:4rem 0 0;
-}
-.privacy p{
-  font-family:ui-serif,"New York",Georgia,serif;
-  font-size:clamp(1.5rem,3.4vw,2.1rem);
-  line-height:1.25;
-  max-width:24ch;
-  margin:0 0 1rem;
-}
-.privacy .sub{
-  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  font-size:1rem;
-  line-height:1.6;
-  color:var(--ink-soft);
-  max-width:46ch;
-}
-
-/* ---------- signup ---------- */
-
-.visually-hidden{
-  position:absolute;
-  width:1px;height:1px;
-  padding:0;margin:-1px;
-  overflow:hidden;
-  clip:rect(0 0 0 0);
-  white-space:nowrap;
-  border:0;
-}
-
-.signup-form{max-width:36rem;margin:2rem 0 0}
-
-.field-row{
-  display:flex;
-  gap:.75rem;
-  flex-wrap:wrap;
-}
-
-.field-row input[type=email]{
-  flex:1 1 16rem;
-  min-width:0;
-  font:inherit;
-  color:var(--ink);
-  background:#FFFDFA;
-  border:1px solid var(--line);
-  border-radius:12px;
-  padding:.85rem 1rem;
-}
-.field-row input[type=email]::placeholder{color:#A79E95}
-.field-row input[type=email]:focus-visible{
-  outline:2px solid var(--clay);
-  outline-offset:1px;
-  border-color:var(--clay);
-}
-
-.field-row button{
-  font:inherit;
-  font-weight:600;
-  color:#FFFDFA;
-  background:var(--clay);
-  border:1px solid var(--clay);
-  border-radius:12px;
-  padding:.85rem 1.5rem;
-  cursor:pointer;
-}
-.field-row button:hover{background:#9C5334;border-color:#9C5334}
-
-.check{
-  display:flex;
-  align-items:flex-start;
-  gap:.65rem;
-  margin:1.15rem 0 0;
-  font-size:.9375rem;
-  line-height:1.5;
-  color:var(--ink-soft);
-  cursor:pointer;
-}
-.check input{
-  margin:.25rem 0 0;
-  width:1.05rem;
-  height:1.05rem;
-  accent-color:var(--clay);
-  flex:none;
-}
-.check a{color:var(--clay)}
-.check .sub{display:block;margin-top:.35rem}
-
-.trap{
-  position:absolute;
-  left:-9999px;
-  width:1px;
-  height:1px;
-  overflow:hidden;
-}
-
-/* ---------- footer ---------- */
-
-.foot{
-  margin-top:5rem;
-  border-top:1px solid var(--line);
-  padding:2rem 0 3.5rem;
-  font-size:.9375rem;
-  color:var(--ink-soft);
-}
-.foot .wrap{
-  display:flex;
-  flex-wrap:wrap;
-  gap:.75rem 1.75rem;
-  align-items:baseline;
-  justify-content:space-between;
-}
-.foot nav{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem}
-.foot a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
-.foot a:hover{color:var(--clay)}
-.foot .copy{margin:0}
-
-/* ---------- responsive ---------- */
-
-@media (max-width:760px){
-  .pair{gap:1.5rem}
-  .split,
-  .split.flip{grid-template-columns:minmax(0,1fr);gap:2rem}
-  .split.flip .split-text{order:1}
-  .split.flip .split-media{order:2}
-  .split-media{max-width:270px}
-  .hero{padding-top:2.5rem}
-  .hero-grid{grid-template-columns:minmax(0,1fr);gap:2.5rem}
-  .band{margin-top:3rem}
-  .rule{margin-top:3.5rem}
-  .section{padding-top:3rem}
-}
-
-@media (max-width:420px){
-  .pair{grid-template-columns:minmax(0,1fr);gap:2rem;max-width:16rem}
-}
-
-@media (prefers-reduced-motion:reduce){
-  *{animation:none !important;transition:none !important}
-}
-</style>
+<link rel="stylesheet" href="/home.css">
 </head>
 
 <body>
 
 <header class="masthead">
   <div class="wrap">
-    <img class="mark" src="tomera_lockup_horizontal_light.svg" alt="Tomera">
-    <!-- DE link -->
+    <img class="mark" src="/tomera_lockup_horizontal_light.svg" alt="Tomera">
     <div class="mast-right">
-      <a class="status" href="https://apps.apple.com/app/id6790134255?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6790134255">Now on the App Store</a>
       <a class="lang" href="/de/" hreflang="de" lang="de">Deutsch</a>
+      <a class="pill" href="https://apps.apple.com/app/id6790134255?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6790134255">App Store</a>
     </div>
   </div>
 </header>
 
 <main>
 
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-grid">
-
+  <div class="edge">
+    <section class="panel hero">
+      <div class="wrap">
         <div class="hero-text">
-          <p class="eyebrow">Cycle-aware strength training</p>
-          <h1>Get stronger, even on the hard days of your cycle.</h1>
-          <p class="lede">
-            Your plan adjusts when your period, symptoms or energy calls for it,
-            <span class="second">and explains every training decision.</span>
-          </p>
-          <div class="get">
-            <a href="https://apps.apple.com/app/id6790134255?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6790134255">
-              <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1796601600" alt="Download on the App Store" width="143" height="48">
-            </a>
-            <p class="where">Available now in Germany, Austria and Switzerland. Pre-order in the US, out January 4.</p>
-          </div>
-          <p class="pair-note">
-            Same person, same program, two days in the same cycle. What you
-            report changes what the app asks of you.
-          </p>
+          <p class="eyebrow">Strength training at home, with dumbbells</p>
+          <h1>Get stronger, even on the <em>hard days</em> of your cycle.</h1>
+          <p class="lede">Tomera fits your workout to your period, symptoms and energy, and explains every change.</p>
+          <div class="get"><a href="https://apps.apple.com/app/id6790134255?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6790134255"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1796601600" alt="Download on the App Store" width="143" height="48"></a></div>
+          <p class="small">Free for 14 days, then $59.99 a year or $9.99 a month. For iPhone with iOS&nbsp;18 or later.</p>
+            <!-- From January 4, replace with: Available in the US, Germany, Austria and Switzerland. -->
+            <p class="small">Available now in Germany, Austria and Switzerland. Pre-order in the US, out January 4.</p>
         </div>
-
-        <div class="pair">
-          <figure class="screen" style="margin:0">
-            <figcaption>
-              <span class="day"><span class="dot m"></span>Day 1</span>
-              <span class="say">Your period is here and you reported cramps, so today is gentler.</span>
-            </figcaption>
+        <div>
+          <div class="pair">
+          <figure class="screen">
+            <figcaption><span class="day"><span class="dot m"></span>Day 1</span>Your period is here and you reported cramps, so today is gentler.</figcaption>
             <img class="shot" src="hero-hard-day.jpg" alt="An exercise screen on a hard day: the target is lowered to 4 to 8 reps, with the explanation that the volume was pulled back for today.">
           </figure>
-
-          <figure class="screen" style="margin:0">
-            <figcaption>
-              <span class="day"><span class="dot f"></span>Day 10</span>
-              <span class="say">Nothing to report today, so you get the full workout as planned.</span>
-            </figcaption>
+          <figure class="screen">
+            <figcaption><span class="day"><span class="dot f"></span>Day 10</span>Nothing to report today, so you get the full workout as planned.</figcaption>
             <img class="shot" src="hero-normal-day.jpg" alt="An exercise screen on an ordinary day: the full target of 8 to 12 reps, with the explanation of what moves it up.">
           </figure>
-        </div>
-
-      </div>
-
-      <div class="band" role="img" aria-label="A cycle shown as four phases: menstrual, follicular, ovulation, luteal.">
-        <span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span>
-      </div>
-      <ul class="band-key">
-        <li><span class="dot m"></span>Menstrual</li>
-        <li><span class="dot f"></span>Follicular</li>
-        <li><span class="dot o"></span>Ovulation</li>
-        <li><span class="dot l"></span>Luteal</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="split">
-        <div class="split-text">
-          <h2>Strength training built for cycles that don't behave.</h2>
-          <p class="conditions">
-            PCOS. Endometriosis. Irregular cycles. Hormonal contraception.
-            Perimenopause.
-          </p>
-          <p>
-            Every body plays by its own rules. Whether your cycle runs 21, 28 or 
-            40 days, with or without a bleed, your training follows what you
-            report at check-in. When a phase is only an estimate, the app says so. 
-            Where you logged nothing, the calendar stays empty.
-          </p>
-        </div>
-        <div class="split-media">
-          <img class="shot" src="training-by-feel.jpg" alt="The Tomera home screen for a user without a regular period: the next workout, and a card explaining that training follows what she reports at check-in.">
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
+    </section>
   </div>
 
-  <section class="section">
+  <div class="edge">
+    <picture>
+      <source media="(max-width:700px)" srcset="/training-at-home-phone.jpg" width="900" height="1125">
+      <img class="photo" src="/training-at-home.jpg" width="2200" height="1232" alt="A woman doing lunges with dumbbells at home, on a mat in front of the sofa.">
+    </picture>
+  </div>
+
+  <section class="section center" id="equipment">
     <div class="wrap">
-      <div class="split flip">
+      <p class="eyebrow">What you need</p>
+      <h2>A few dumbbells and <em>some floor space</em>.</h2>
+      <ul class="cards">
+        <li><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 32h20M16 20v24M22 16v32M42 16v32M48 20v24M11 27v10M53 27v10"/></svg><span>Dumbbells</span></li>
+        <li><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="25" ry="13" transform="rotate(-24 32 32)"/><ellipse cx="32" cy="32" rx="19" ry="7.5" transform="rotate(-24 32 32)"/></svg><span>Bands</span></li>
+        <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="50" cy="25" r="5"/><path d="M8 48l34-15M42 33l-2 15M8 48h5M40 48h6"/></svg><span>Your body weight</span></li>
+      </ul>
+      <p>35 exercises, each with a video. You can start with no equipment at all.</p>
+      <p class="small">Gym machines aren't included yet, so if you only train in a gym, Tomera isn't the right fit right now.</p>
+    </div>
+  </section>
+
+  <section class="section statement center">
+    <div class="wrap">
+      <h2>Strength training built for cycles that <em>don't behave</em>.</h2>
+      <ul class="tags">
+        <li>PCOS (now also called PMOS)</li><li>Endometriosis</li><li>Irregular cycles</li><li>Hormonal contraception</li><li>Perimenopause</li>
+      </ul>
+      <p>Many cycle training guides and apps expect a regular, natural cycle. Tomera works without one.</p>
+    </div>
+  </section>
+
+  <div class="edge">
+    <section class="panel sand">
+      <div class="wrap split">
         <div class="split-text">
-          <h2>On hormonal contraception, Tomera follows how you feel each day.</h2>
+          <p class="eyebrow">Your rhythm</p>
+          <h2>21, 28 or <em>40 days</em>.</h2>
+          <p>Every body plays by its own rules. With or without a bleed, your training follows what you report at check-in. When a phase is only an estimate, the app says so. Where you logged nothing, the calendar stays empty.</p>
+        </div>
+        <div class="split-media">
+            <img class="shot" src="training-by-feel.jpg" alt="The Tomera home screen for a user without a regular period: the next workout, and a card explaining that training follows what she reports at check-in.">
+          </div>
+      </div>
+    </section>
+
+    <section class="panel green">
+      <div class="wrap split flip">
+        <div class="split-text">
+          <p class="eyebrow">Hormonal contraception</p>
+          <h2>Tomera follows how you feel <em>each day</em>.</h2>
           <p>
             Tomera doesn't invent phases for a cycle you aren't having.
             It follows the schedule you set and the bleed days you log.
             Adjustments come from the symptoms and the energy you report.
           </p>
-
-          <div class="floor">
-            <p>
+          <div class="note"><p>
               <strong>No bleed at all?</strong> Continuous pill, implant,
               hormonal coil, postpartum, breastfeeding, amenorrhea. Tell the app
               during setup and it stops showing phases it can't read. Your
               training keeps running on symptoms, energy and pain. Nothing asks
               you for a date you don't have.
-            </p>
-          </div>
+            </p></div>
         </div>
         <div class="split-media">
-          <img class="shot" src="today-contraception.jpg" alt="The Tomera home screen for a user on hormonal contraception, showing active hormone days and the next workout, with no cycle phase or day count.">
-        </div>
+            <img class="shot" src="today-contraception.jpg" alt="The Tomera home screen for a user on hormonal contraception, showing active hormone days and the next workout, with no cycle phase or day count.">
+          </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <div class="wrap">
-    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
-  </div>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="split">
+    <section class="panel warm">
+      <div class="wrap split">
         <div class="split-text">
-          <h2>Every number comes with its reasoning.</h2>
-          <p>
-            Most training apps hand you a set and a rep count and leave you to
-            guess where they came from. Tomera shows the decision: what you did
-            last time, what it is holding, what it changed today, and what would
-            move the target up.
-          </p>
-          <p>
-            The rules are fixed and readable. Nothing is a black box, and if
-            something hurts, the app stops that exercise and offers an alternative or lets you skip it.
-          </p>
-
-          <div class="floor">
-            <p>
+          <p class="eyebrow">Your progress</p>
+          <h2>Every number comes with <em>its reasoning</em>.</h2>
+            <p>A set and a rep count alone leave you guessing where they came from. Tomera shows the decision: what you did last time, what it is holding, what it changed today, and what would move the target up.</p>
+            <p>If something hurts, the app stops that exercise and offers an alternative or lets you skip it.</p>
+          <div class="note"><p>
               <strong>About the evidence.</strong> Research on training by cycle
               phase is mixed, and it varies a lot from person to person. Tomera
               is built conservatively because of that. It holds a target sooner
               than it raises one, and it doesn't promise you a percentage.
-            </p>
-          </div>
+            </p></div>
         </div>
         <div class="split-media">
-          <img class="shot" src="progress-by-phase.jpg" alt="An exercise progress screen: best and latest load, a chart of the best set per session with each session colored by its cycle phase, and the logged history with records and effort ratings.">
-        </div>
+            <img class="shot" src="progress-by-phase.jpg" alt="An exercise progress screen: best and latest load, a chart of the best set per session with each session colored by its cycle phase, and the logged history with records and effort ratings.">
+          </div>
+      </div>
+    </section>
+
+    <section class="photo-panel">
+      <picture>
+        <source media="(max-width:700px)" srcset="/quiet-day-at-home-phone.jpg" width="900" height="1170">
+        <img src="/quiet-day-at-home.jpg" width="2200" height="1232" loading="lazy" alt="A middle-aged woman stretching on a mat in her living room.">
+      </picture>
+      <div class="over">
+        <p class="eyebrow">Your energy</p>
+        <h2>Quiet days <em>count too</em>.</h2>
+        <p>Say how much energy you have today, and Tomera adjusts your workout to it.</p>
+      </div>
+    </section>
+
+    <section class="panel night center">
+      <div class="wrap">
+        <p class="eyebrow">Your data</p>
+        <h2 class="big-line">Your training and cycle data stays <em>on your phone</em>.</h2>
+        <p>No account and no sign-up. Your training data never leaves your phone
+        unless you export it.</p>
+        <p class="small">Only if you agree, Tomera sends anonymous statistics about which setup and
+        subscription steps people reach. Your cycle, symptoms and workouts are never
+        part of that.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="section center maker" id="about">
+    <div class="wrap">
+      <h2 class="eyebrow">Who's behind it</h2>
+      <p class="quote">I wanted a strength app that meets me where I am.<br>So I built one.</p>
+      <p>I'm Emilia, and I made Tomera for women who want to get stronger at their own pace. No challenges, no rankings, no guilt. There are no investors and no ads. If you write, I'm the one who answers: <a href="mailto:support@tomera.app">support@tomera.app</a></p>
+    </div>
+  </section>
+
+  <div class="edge">
+    <section class="panel sand center" id="price">
+      <div class="wrap">
+        <p class="eyebrow">Price</p>
+        <h2>Try it <em>free</em> for 14 days.</h2>
+        <ul class="plans">
+        <li><span class="amount">$59.99</span> <span class="per">a year</span></li>
+        <li><span class="amount">$9.99</span> <span class="per">a month</span></li>
+      </ul>
+        <p style="max-width:44ch">
+        Both plans include everything. There is no free version. Cancel anytime in
+        your Apple Account settings.
+      </p>
+        <p class="small">
+        US prices. In Germany and Austria: €59.99 a year or €9.99 a month. In
+        Switzerland, the App Store shows the price.
+      </p>
+      </div>
+    </section>
+  </div>
+
+  <section class="section" id="questions">
+    <div class="wrap ask">
+      <h2>Good <em>questions</em>.</h2>
+      <div class="faq">
+        <details>
+          <summary>Do I need dumbbells?</summary>
+          <p>No. Many exercises use bands or your body weight. Dumbbells let you add weight step by step.</p>
+        </details>
+        <details>
+          <summary>Does Tomera work on birth control?</summary>
+          <p>Yes. It won't show you made-up cycle phases. It goes by your symptoms and energy.</p>
+        </details>
+        <details>
+          <summary>Will cycle-based training build more muscle?</summary>
+          <p>That isn't proven, and the research is mixed. Tomera adjusts to how you feel on the day and promises no extra gains.</p>
+        </details>
+        <details>
+          <summary>What if an exercise hurts?</summary>
+          <p>Report the pain and Tomera stops the exercise. You get an alternative or skip it.</p>
+        </details>
+        <details>
+          <summary>Does Tomera replace medical advice?</summary>
+          <p>No. It doesn't diagnose or treat any condition.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <div class="wrap">
-    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
-  </div>
-
-  <section class="privacy">
-    <div class="wrap">
-      <p>Your training and cycle data stays on your phone.</p>
-      <p class="sub">
-        No account and no sign-up. Your training data never leaves your phone
-        unless you export it.
-      </p>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <div class="rule"><span class="m"></span><span class="f"></span><span class="o"></span><span class="l"></span></div>
-  </div>
-
-  <section class="section signup">
-    <div class="wrap">
-      <h2>Stay in the loop.</h2>
-      <p>
+  <div class="edge">
+    <section class="panel center" style="background:var(--card);margin-bottom:.75rem">
+      <div class="wrap">
+        <h2>Stay in the <em>loop</em>.</h2>
+        <p>
         Occasional emails with news, nothing else. You can unsubscribe at any
         time.
       </p>
-      <p>
-        Tomera is a paid app with a 14-day free trial. There is no free tier and
-        no advertising.
-      </p>
-
-      <form class="signup-form" method="POST" action="https://997e5c6c.sibforms.com/serve/MUIFAInjLkI9BZ-_YHcJpXrPfrME7gpY-C5KtAcmL5wEEbNbIvtaREf4I5l1dRZqAfcch8onMNO19d3HGkPSOKheLhPxkEoBjYmm0zHOeNOYe56IjKCn996uexb-MR3R1acwbJ0tjDbsF9t0eUaotpARieKh8zZwSJwTjdTZuwRWr3pZIW7mYd5KVzApCqODuahFCHlXtdinkGbeCw==">
+        <form class="signup-form" method="POST" action="https://997e5c6c.sibforms.com/serve/MUIFAInjLkI9BZ-_YHcJpXrPfrME7gpY-C5KtAcmL5wEEbNbIvtaREf4I5l1dRZqAfcch8onMNO19d3HGkPSOKheLhPxkEoBjYmm0zHOeNOYe56IjKCn996uexb-MR3R1acwbJ0tjDbsF9t0eUaotpARieKh8zZwSJwTjdTZuwRWr3pZIW7mYd5KVzApCqODuahFCHlXtdinkGbeCw==">
         <div class="field-row">
           <label class="visually-hidden" for="EMAIL">Email address</label>
           <input
@@ -671,8 +283,9 @@ a.status:hover{color:var(--clay)}
         <input type="hidden" name="locale" value="en">
         <input type="hidden" name="html_type" value="simple">
       </form>
-    </div>
-  </section>
+      </div>
+    </section>
+  </div>
 
 </main>
 
